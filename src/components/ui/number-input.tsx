@@ -32,7 +32,8 @@ export const NumberInput = ({
   };
 
   const handleKeyDown = (event: KeyboardEvent<HTMLInputElement>) => {
-    if (event.key === "Enter") commit(draft);
+    const isImeConfirm = event.nativeEvent.isComposing || event.nativeEvent.keyCode === 229;
+    if (event.key === "Enter" && !isImeConfirm) commit(draft);
     onKeyDown?.(event);
   };
 

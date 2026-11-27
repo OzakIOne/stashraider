@@ -72,7 +72,7 @@ export const ReverseView = ({ onInspect }: { onInspect: (item: CatalogItem) => v
     [plans, rarity, sort],
   );
   const bestPerSlot = useMemo(
-    () => [...sources].sort((left, right) => right.yieldPerSlot - left.yieldPerSlot)[0],
+    () => sources.toSorted((left, right) => right.yieldPerSlot - left.yieldPerSlot)[0],
     [sources],
   );
 
