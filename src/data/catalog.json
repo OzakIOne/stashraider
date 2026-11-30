@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-23T19:08:58.274Z",
+  "generatedAt": "2026-11-30T20:06:48.719Z",
   "source": "ARC Raiders Wiki",
   "sourceUrl": "https://arcraiders.wiki",
   "counts": {
     "items": 665,
-    "recycling": 667,
-    "crafting": 298,
+    "recycling": 659,
+    "crafting": 294,
     "unknownOutputs": 1
   },
   "unknownOutputs": [
@@ -2565,8 +2565,8 @@
       "locations": [],
       "image": "/icons/silencer-iii.webp",
       "recycle": {
-        "Mod Components": 1,
-        "Wires": 3
+        "Wires": 3,
+        "Mod Components": 1
       },
       "craftedFrom": [],
       "usedIn": []
@@ -12122,11 +12122,6 @@
           "station": "Gunsmith 1"
         },
         {
-          "result": "Fisherman0/Amplified Weapon Table IV",
-          "qty": 3,
-          "station": "Gunsmith 1"
-        },
-        {
           "result": "Grappling Hook",
           "qty": 1,
           "station": "Utility Station 1"
@@ -13205,16 +13200,6 @@
         },
         {
           "result": "Ferro IV",
-          "qty": 1,
-          "station": "Gunsmith 1"
-        },
-        {
-          "result": "Fisherman0/Amplified Weapon Table III",
-          "qty": 1,
-          "station": "Gunsmith 1"
-        },
-        {
-          "result": "Fisherman0/Amplified Weapon Table IV",
           "qty": 1,
           "station": "Gunsmith 1"
         },
@@ -16809,7 +16794,7 @@
           "ingredients": [
             {
               "item": "Research Points",
-              "qty": 2000
+              "qty": 1500
             },
             {
               "item": "Shredder Gyro",
@@ -16912,8 +16897,8 @@
       "locations": [],
       "image": "/icons/kettle-i.webp",
       "recycle": {
-        "Metal Parts": 6,
-        "Rubber Parts": 4
+        "Metal Parts": 3,
+        "Rubber Parts": 2
       },
       "craftedFrom": [
         {
@@ -16952,8 +16937,8 @@
       "locations": [],
       "image": "/icons/kettle-ii.webp",
       "recycle": {
-        "Metal Parts": 12,
-        "Rubber Parts": 12
+        "Metal Parts": 6,
+        "Rubber Parts": 6
       },
       "craftedFrom": [
         {
@@ -16996,8 +16981,8 @@
       "locations": [],
       "image": "/icons/kettle-iii.webp",
       "recycle": {
-        "Metal Parts": 24,
-        "Simple Gun Parts": 2
+        "Metal Parts": 12,
+        "Simple Gun Parts": 1
       },
       "craftedFrom": [
         {
@@ -17040,8 +17025,8 @@
       "locations": [],
       "image": "/icons/kettle-iv.webp",
       "recycle": {
-        "Mechanical Components": 4,
-        "Simple Gun Parts": 4
+        "Mechanical Components": 2,
+        "Simple Gun Parts": 2
       },
       "craftedFrom": [
         {
@@ -17502,16 +17487,6 @@
           "station": "Gunsmith 1"
         },
         {
-          "result": "Fisherman0/Amplified Weapon Table II",
-          "qty": 8,
-          "station": "Gunsmith 1"
-        },
-        {
-          "result": "Fisherman0/Amplified Weapon Table III",
-          "qty": 10,
-          "station": "Gunsmith 1"
-        },
-        {
           "result": "Hairpin I",
           "qty": 2,
           "station": "Workbench, Gunsmith I"
@@ -17960,11 +17935,6 @@
           "result": "Firecracker",
           "qty": 4,
           "station": "Utility Station 1"
-        },
-        {
-          "result": "Fisherman0/Amplified Weapon Table II",
-          "qty": 10,
-          "station": "Gunsmith 1"
         },
         {
           "result": "Hairpin I",
